@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ajude o Próximo</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Ajude o Próximo</h1>
+    <nav class="menu">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li class="dropdown">
+          <a href="projetos.html">Projetos</a>
+          <ul class="submenu">
+            <li><a href="#">Voluntariado</a></li>
+            <li><a href="#">Doações</a></li>
+          </ul>
+        </li>
+        <li><a href="cadastro.html">Cadastro</a></li>
+      </ul>
+      <div class="hamburguer">&#9776;</div>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Transforme o mundo com pequenas ações</h2>
+      <p>Nosso objetivo é conectar pessoas dispostas a ajudar com projetos que fazem a diferença.</p>
+      <img src="imagens/ajuda.jpg" alt="Imagem de pessoas ajudando" class="imagem-principal">
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Ajude o Próximo - Todos os direitos reservados.</p>
+  </footer>
+
+  <script>
+    // Menu hambúrguer interativo
+    const hamburguer = document.querySelector('.hamburguer');
+    const menu = document.querySelector('.menu ul');
+    hamburguer.addEventListener('click', () => {
+      menu.classList.toggle('ativo');
+    });
+  </script>
+</body>
+</html>
